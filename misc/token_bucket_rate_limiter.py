@@ -10,7 +10,7 @@ from __future__ import annotations
 from collections import deque
 from dataclasses import dataclass, field
 from typing import Callable
-
+ # AND NOW I'M MAKING SOME CHANGES
 
 @dataclass(frozen=True)
 class RateLimitDecision:
@@ -157,7 +157,7 @@ def run_simulation() -> None:
         (0.0, "pro-tier", 7.0),    # blocked by token bucket (6.0 left)
     ]
 
-    print("t(s)  | tenant     | cost | allowed | reason                  | tokens | retry_after")
+    print("t(s) AAAA  | tenant     | cost | allowed | reason                  | tokens | retry_after")
     print("-" * 86)
     last_t = 0.0
     for offset, tenant, cost in events:
