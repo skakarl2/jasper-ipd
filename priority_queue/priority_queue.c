@@ -16,7 +16,7 @@ higher_priority(const PriorityQueueItem *left, const PriorityQueueItem *right)
 {
     return left->priority > right->priority;
 }
-
+// here's a human addition comment
 static bool
 reserve_one(PriorityQueue *queue)
 {
