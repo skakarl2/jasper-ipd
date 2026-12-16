@@ -21,7 +21,7 @@ public final class CheckersGame {
             return this == RED ? BLACK : RED;
         }
     }
-
+// Hi This is my additional comment. 
     public enum Piece {
         RED_MAN(Player.RED, false),
         RED_KING(Player.RED, true),
